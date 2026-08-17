@@ -245,8 +245,8 @@ export default function DashboardPage() {
           display: flex;
           align-items: center;
           gap: 1rem;
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.8) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.95) 0%, rgba(250, 245, 240, 0.8) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.875rem;
           padding: 1.5rem;
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -306,12 +306,12 @@ export default function DashboardPage() {
 
         /* Section */
         .section {
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.9) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.95) 0%, rgba(250, 245, 240, 0.85) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.875rem;
           padding: 2rem;
           margin-bottom: 2rem;
-          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
           backdrop-filter: blur(8px);
         }
@@ -327,7 +327,7 @@ export default function DashboardPage() {
           justify-content: space-between;
           align-items: center;
           margin-bottom: 1.5rem;
-          border-bottom: 1px solid var(--border, #E2E8F0);
+          border-bottom: 1px solid #E8DFD5;
           padding-bottom: 1rem;
         }
 
@@ -361,22 +361,22 @@ export default function DashboardPage() {
           align-items: center;
           gap: 1rem;
           padding: 1.25rem;
-          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.6) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(250, 245, 240, 0.7) 0%, rgba(243, 235, 224, 0.5) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.5rem;
           transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .exercise-item:hover {
           box-shadow: 0 4px 12px rgba(15, 118, 110, 0.08);
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.9) 0%, rgba(250, 245, 240, 0.7) 100%);
           border-color: var(--primary-lighter, #5EEAD4);
           transform: translateX(2px);
         }
 
         .exercise-item.completed {
           opacity: 0.6;
-          background: linear-gradient(135deg, var(--bg-tertiary, #F1F5F9) 0%, rgba(225, 232, 239, 0.4) 100%);
+          background: linear-gradient(135deg, rgba(243, 235, 224, 0.6) 0%, rgba(232, 223, 213, 0.4) 100%);
         }
 
         .exercise-item.completed .exercise-name {
@@ -433,21 +433,21 @@ export default function DashboardPage() {
           align-items: center;
           gap: 1rem;
           padding: 1rem;
-          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.5) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(250, 245, 240, 0.7) 0%, rgba(243, 235, 224, 0.5) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.5rem;
           transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .meal-item:hover {
           box-shadow: 0 4px 12px rgba(20, 184, 166, 0.08);
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.9) 0%, rgba(250, 245, 240, 0.7) 100%);
           border-color: var(--primary-lighter, #5EEAD4);
         }
 
         .meal-item.completed {
           opacity: 0.6;
-          background: linear-gradient(135deg, var(--bg-tertiary, #F1F5F9) 0%, rgba(225, 232, 239, 0.4) 100%);
+          background: linear-gradient(135deg, rgba(243, 235, 224, 0.6) 0%, rgba(232, 223, 213, 0.4) 100%);
         }
 
         .meal-item.completed .meal-name {
@@ -505,7 +505,7 @@ export default function DashboardPage() {
         .glass.filled {
           background: linear-gradient(135deg, var(--primary, #0F766E) 0%, var(--primary-light, #14B8A6) 100%);
           border-color: var(--primary, #0F766E);
-          box-shadow: 0 4px 8px rgba(15, 118, 110, 0.15);
+          box-shadow: 0 4px 8px rgba(15, 118, 110, 0.2);
         }
 
         .glass:hover {
@@ -531,21 +531,21 @@ export default function DashboardPage() {
           align-items: center;
           gap: 1rem;
           padding: 1rem;
-          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.5) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(250, 245, 240, 0.7) 0%, rgba(243, 235, 224, 0.5) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.5rem;
           transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .task-item:hover {
           box-shadow: 0 4px 12px rgba(217, 119, 6, 0.08);
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.9) 0%, rgba(250, 245, 240, 0.7) 100%);
           border-color: var(--accent-lighter, #F59E0B);
         }
 
         .task-item.completed {
           opacity: 0.6;
-          background: linear-gradient(135deg, var(--bg-tertiary, #F1F5F9) 0%, rgba(225, 232, 239, 0.4) 100%);
+          background: linear-gradient(135deg, rgba(243, 235, 224, 0.6) 0%, rgba(232, 223, 213, 0.4) 100%);
         }
 
         .task-item.completed .task-title {

@@ -219,18 +219,18 @@ export default function NutritionPage() {
         }
 
         .summary-box {
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.8) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.95) 0%, rgba(250, 245, 240, 0.8) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.875rem;
           padding: 1.5rem;
           text-align: center;
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .summary-box:hover {
           transform: translateY(-2px);
-          box-shadow: 0 8px 20px rgba(15, 118, 110, 0.1);
+          box-shadow: 0 8px 20px rgba(15, 118, 110, 0.08);
           border-color: var(--primary-lighter, #5EEAD4);
         }
 
@@ -290,11 +290,11 @@ export default function NutritionPage() {
         }
 
         .section-card {
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.9) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.95) 0%, rgba(250, 245, 240, 0.85) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.875rem;
           padding: 1.5rem;
-          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
           backdrop-filter: blur(8px);
         }
 

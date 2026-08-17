@@ -85,13 +85,13 @@ body {
 }
 
 html {
-  background: linear-gradient(135deg, #FFFFFF 0%, #F0F9F7 50%, #F8FAFB 100%);
+  background: linear-gradient(135deg, #FFFBF7 0%, #FAF5F0 40%, #F3EBE0 100%);
   min-height: 100vh;
 }
 
 @media (prefers-color-scheme: dark) {
   html {
-    background: linear-gradient(135deg, #0F172A 0%, #1A2F3F 50%, #162032 100%);
+    background: linear-gradient(135deg, #1A1410 0%, #2A2015 50%, #1F1810 100%);
   }
 }
 

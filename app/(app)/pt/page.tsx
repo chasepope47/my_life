@@ -310,11 +310,11 @@ export default function PTPage() {
         }
 
         .section-card {
-          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.9) 100%);
-          border: 1px solid var(--border, #E2E8F0);
+          background: linear-gradient(135deg, rgba(255, 253, 251, 0.95) 0%, rgba(250, 245, 240, 0.85) 100%);
+          border: 1px solid #E8DFD5;
           border-radius: 0.875rem;
           padding: 1.5rem;
-          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
           backdrop-filter: blur(8px);
         }
 
