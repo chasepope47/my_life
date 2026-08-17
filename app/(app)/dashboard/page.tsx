@@ -236,27 +236,42 @@ export default function DashboardPage() {
         /* Summary Cards */
         .summary-cards {
           display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-          gap: 1rem;
+          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+          gap: 1.5rem;
+          margin-bottom: 2rem;
         }
 
         .summary-card {
           display: flex;
           align-items: center;
           gap: 1rem;
-          background-color: var(--bg-secondary, #F3F1EF);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
-          padding: 1.25rem;
-          transition: box-shadow 0.2s ease;
+          background-color: var(--bg-base, #FFFFFF);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.75rem;
+          padding: 1.5rem;
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          position: relative;
+          overflow: hidden;
+        }
+
+        .summary-card::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          height: 3px;
+          background: linear-gradient(90deg, var(--primary, #0F766E), var(--primary-light, #14B8A6));
         }
 
         .summary-card:hover {
-          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+          box-shadow: var(--shadow-md, 0 4px 12px rgba(0, 0, 0, 0.08));
+          border-color: var(--primary-lighter, #5EEAD4);
+          transform: translateY(-2px);
         }
 
         .card-icon {
-          font-size: 2rem;
+          font-size: 2.5rem;
         }
 
         .card-content {
@@ -264,23 +279,32 @@ export default function DashboardPage() {
         }
 
         .card-value {
-          font-size: 1.25rem;
+          font-size: 1.5rem;
           font-weight: 700;
-          color: var(--text-primary, #1F2937);
+          color: var(--text-primary, #0F172A);
+          letter-spacing: -0.3px;
         }
 
         .card-label {
           font-size: 0.875rem;
-          color: var(--text-secondary, #6B7280);
+          color: var(--text-tertiary, #94A3B8);
           margin-top: 0.25rem;
+          font-weight: 500;
         }
 
         /* Section */
         .section {
-          background-color: var(--bg-secondary, #F3F1EF);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
-          padding: 1.5rem;
+          background-color: var(--bg-base, #FFFFFF);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.75rem;
+          padding: 2rem;
+          margin-bottom: 2rem;
+          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
+          transition: all 0.2s ease;
+        }
+
+        .section:hover {
+          box-shadow: var(--shadow-md, 0 4px 12px rgba(0, 0, 0, 0.08));
         }
 
         .section-header {
@@ -288,24 +312,26 @@ export default function DashboardPage() {
           justify-content: space-between;
           align-items: center;
           margin-bottom: 1.5rem;
-          border-bottom: 1px solid var(--border, #E5E7EB);
+          border-bottom: 1px solid var(--border, #E2E8F0);
           padding-bottom: 1rem;
         }
 
         .section-title {
           font-size: 1.25rem;
-          font-weight: 600;
-          color: var(--text-primary, #1F2937);
+          font-weight: 700;
+          color: var(--text-primary, #0F172A);
           margin: 0;
+          letter-spacing: -0.3px;
         }
 
         .section-count {
           font-size: 0.875rem;
           font-weight: 600;
           color: var(--primary, #0F766E);
-          background-color: rgba(15, 118, 110, 0.1);
-          padding: 0.375rem 0.75rem;
-          border-radius: 9999px;
+          background: linear-gradient(135deg, rgba(15, 118, 110, 0.1) 0%, rgba(20, 184, 166, 0.05) 100%);
+          padding: 0.5rem 1rem;
+          border-radius: 0.5rem;
+          border: 1px solid rgba(15, 118, 110, 0.15);
         }
 
         /* Exercise List */
@@ -319,32 +345,36 @@ export default function DashboardPage() {
           display: flex;
           align-items: center;
           gap: 1rem;
-          padding: 1rem;
-          background-color: var(--bg-base, #FAFAF8);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
-          transition: all 0.2s ease;
+          padding: 1.25rem;
+          background-color: var(--bg-secondary, #F8FAFB);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.5rem;
+          transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .exercise-item:hover {
-          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
+          background-color: var(--bg-base, #FFFFFF);
+          border-color: var(--primary-lighter, #5EEAD4);
         }
 
         .exercise-item.completed {
-          opacity: 0.6;
+          opacity: 0.55;
+          background-color: var(--bg-tertiary, #F1F5F9);
         }
 
         .exercise-item.completed .exercise-name {
           text-decoration: line-through;
-          color: var(--text-secondary, #6B7280);
+          color: var(--text-tertiary, #94A3B8);
         }
 
         .checkbox {
-          width: 20px;
-          height: 20px;
+          width: 22px;
+          height: 22px;
           cursor: pointer;
           accent-color: var(--primary, #0F766E);
           flex-shrink: 0;
+          border-radius: 0.375rem;
         }
 
         .exercise-content {
@@ -352,24 +382,26 @@ export default function DashboardPage() {
         }
 
         .exercise-name {
-          font-weight: 600;
-          color: var(--text-primary, #1F2937);
+          font-weight: 700;
+          color: var(--text-primary, #0F172A);
           margin-bottom: 0.5rem;
+          letter-spacing: -0.2px;
         }
 
         .exercise-meta {
           display: flex;
           gap: 1rem;
-          font-size: 0.875rem;
-          color: var(--text-secondary, #6B7280);
+          font-size: 0.85rem;
+          color: var(--text-secondary, #475569);
         }
 
         .pain-badge {
-          background-color: rgba(234, 88, 12, 0.1);
+          background: linear-gradient(135deg, rgba(234, 88, 12, 0.1) 0%, rgba(249, 115, 22, 0.05) 100%);
           color: #EA580C;
-          padding: 0.25rem 0.75rem;
-          border-radius: 9999px;
-          font-weight: 500;
+          padding: 0.375rem 0.75rem;
+          border-radius: 0.375rem;
+          font-weight: 600;
+          border: 1px solid rgba(234, 88, 12, 0.2);
         }
 
         /* Meal List */
@@ -444,20 +476,22 @@ export default function DashboardPage() {
 
         .glass {
           aspect-ratio: 1;
-          border: 2px solid var(--border, #E5E7EB);
-          border-radius: 0.25rem;
-          background-color: var(--bg-base, #FAFAF8);
+          border: 2px solid var(--border, #E2E8F0);
+          border-radius: 0.375rem;
+          background-color: var(--bg-tertiary, #F1F5F9);
           cursor: pointer;
-          transition: all 0.2s ease;
+          transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .glass.filled {
-          background-color: var(--primary, #0F766E);
+          background: linear-gradient(135deg, var(--primary, #0F766E) 0%, var(--primary-light, #14B8A6) 100%);
           border-color: var(--primary, #0F766E);
+          box-shadow: 0 4px 8px rgba(15, 118, 110, 0.15);
         }
 
         .glass:hover {
-          transform: scale(1.05);
+          transform: scale(1.08);
+          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
         }
 
         .hydration-text {
