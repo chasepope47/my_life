@@ -16,3 +16,4 @@
 [2026-08-17T19:45:14.013Z] [INFO] Worker backup deferred: CPU load too high: 68.81
 [2026-08-17T19:47:14.023Z] [INFO] Worker harness deferred: CPU load too high: 79.43
 [2026-08-17T19:47:14.030Z] [INFO] Worker audit deferred: CPU load too high: 79.43
+[2026-08-17T19:50:14.024Z] [INFO] Worker map deferred: CPU load too high: 77.00

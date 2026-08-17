@@ -225,11 +225,13 @@ export default function SettingsPage() {
         }
 
         .settings-section {
-          background-color: var(--bg-secondary, #F3F1EF);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.5rem;
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.9) 100%);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.875rem;
           padding: 1.5rem;
           margin-bottom: 1.5rem;
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          backdrop-filter: blur(8px);
         }
 
         .settings-section h2 {
@@ -299,10 +301,17 @@ export default function SettingsPage() {
           justify-content: space-between;
           align-items: center;
           padding: 1rem;
-          background-color: var(--bg-base, #FAFAF8);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
+          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.6) 100%);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.5rem;
           gap: 1rem;
+          transition: all 0.2s ease;
+        }
+
+        .toggle-item:hover {
+          box-shadow: 0 4px 12px rgba(15, 118, 110, 0.08);
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
+          border-color: var(--primary-lighter, #5EEAD4);
         }
 
         .toggle-info h3 {
@@ -365,10 +374,11 @@ export default function SettingsPage() {
         }
 
         .info-box {
-          background-color: var(--bg-base, #FAFAF8);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
+          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.6) 100%);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.5rem;
           padding: 1rem;
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
         }
 
         .info-box p {

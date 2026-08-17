@@ -236,7 +236,8 @@ export default function PTPage() {
           background: linear-gradient(135deg, var(--primary, #0F766E) 0%, var(--primary-light, #14B8A6) 100%);
           color: white;
           padding: 1.5rem;
-          border-radius: 0.5rem;
+          border-radius: 0.875rem;
+          box-shadow: 0 8px 24px rgba(15, 118, 110, 0.2);
         }
 
         .phase-label {
@@ -309,10 +310,12 @@ export default function PTPage() {
         }
 
         .section-card {
-          background-color: var(--bg-secondary, #F3F1EF);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.5rem;
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.9) 100%);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.875rem;
           padding: 1.5rem;
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          backdrop-filter: blur(8px);
         }
 
         .section-card h3 {

@@ -102,12 +102,19 @@ export default function AppLayout({ children }: AppLayoutProps) {
           display: grid;
           grid-template-columns: 260px 1fr;
           min-height: 100vh;
-          background-color: var(--bg-tertiary, #F1F5F9);
+          background: linear-gradient(135deg, #F9FBFC 0%, #F0F9F7 50%, #F5FFFE 100%);
+        }
+
+        @media (prefers-color-scheme: dark) {
+          .app-container {
+            background: linear-gradient(135deg, #0F172A 0%, #1A2F3F 50%, #162032 100%);
+          }
         }
 
         /* Sidebar */
         .sidebar {
-          background-color: var(--bg-base, #FFFFFF);
+          background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(248, 250, 251, 0.96) 100%);
+          backdrop-filter: blur(20px);
           border-right: 1px solid var(--border, #E2E8F0);
           padding: 2rem 1.5rem;
           display: flex;
@@ -117,7 +124,13 @@ export default function AppLayout({ children }: AppLayoutProps) {
           top: 0;
           max-height: 100vh;
           overflow-y: auto;
-          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
+          box-shadow: 4px 0px 16px rgba(0, 0, 0, 0.06);
+        }
+
+        @media (prefers-color-scheme: dark) {
+          .sidebar {
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.98) 0%, rgba(30, 41, 59, 0.96) 100%);
+          }
         }
 
         .sidebar-header {
@@ -289,14 +302,21 @@ export default function AppLayout({ children }: AppLayoutProps) {
         .main-layout {
           display: flex;
           flex-direction: column;
-          background-color: var(--bg-base, #FFFFFF);
+          background: transparent;
         }
 
         .app-header {
           padding: 2rem;
           border-bottom: 1px solid var(--border, #E2E8F0);
-          background-color: var(--bg-base, #FFFFFF);
-          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
+          background: linear-gradient(180deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 251, 0.8) 100%);
+          backdrop-filter: blur(10px);
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        @media (prefers-color-scheme: dark) {
+          .app-header {
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.8) 100%);
+          }
         }
 
         .header-content {

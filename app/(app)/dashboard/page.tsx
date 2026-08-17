@@ -245,13 +245,14 @@ export default function DashboardPage() {
           display: flex;
           align-items: center;
           gap: 1rem;
-          background-color: var(--bg-base, #FFFFFF);
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.8) 100%);
           border: 1px solid var(--border, #E2E8F0);
-          border-radius: 0.75rem;
+          border-radius: 0.875rem;
           padding: 1.5rem;
           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
           position: relative;
           overflow: hidden;
+          backdrop-filter: blur(8px);
         }
 
         .summary-card::before {
@@ -260,14 +261,25 @@ export default function DashboardPage() {
           top: 0;
           left: 0;
           right: 0;
-          height: 3px;
+          height: 4px;
           background: linear-gradient(90deg, var(--primary, #0F766E), var(--primary-light, #14B8A6));
         }
 
+        .summary-card::after {
+          content: '';
+          position: absolute;
+          top: -50%;
+          right: -50%;
+          width: 100%;
+          height: 100%;
+          background: radial-gradient(circle, rgba(94, 234, 212, 0.1) 0%, transparent 70%);
+          pointer-events: none;
+        }
+
         .summary-card:hover {
-          box-shadow: var(--shadow-md, 0 4px 12px rgba(0, 0, 0, 0.08));
+          box-shadow: 0 8px 20px rgba(15, 118, 110, 0.12);
           border-color: var(--primary-lighter, #5EEAD4);
-          transform: translateY(-2px);
+          transform: translateY(-4px);
         }
 
         .card-icon {
@@ -294,17 +306,20 @@ export default function DashboardPage() {
 
         /* Section */
         .section {
-          background-color: var(--bg-base, #FFFFFF);
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.9) 100%);
           border: 1px solid var(--border, #E2E8F0);
-          border-radius: 0.75rem;
+          border-radius: 0.875rem;
           padding: 2rem;
           margin-bottom: 2rem;
-          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
-          transition: all 0.2s ease;
+          box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          backdrop-filter: blur(8px);
         }
 
         .section:hover {
-          box-shadow: var(--shadow-md, 0 4px 12px rgba(0, 0, 0, 0.08));
+          box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+          border-color: var(--primary-lighter, #5EEAD4);
+          transform: translateY(-2px);
         }
 
         .section-header {
@@ -346,21 +361,22 @@ export default function DashboardPage() {
           align-items: center;
           gap: 1rem;
           padding: 1.25rem;
-          background-color: var(--bg-secondary, #F8FAFB);
+          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.6) 100%);
           border: 1px solid var(--border, #E2E8F0);
           border-radius: 0.5rem;
           transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .exercise-item:hover {
-          box-shadow: var(--shadow-sm, 0 1px 2px rgba(0, 0, 0, 0.04));
-          background-color: var(--bg-base, #FFFFFF);
+          box-shadow: 0 4px 12px rgba(15, 118, 110, 0.08);
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
           border-color: var(--primary-lighter, #5EEAD4);
+          transform: translateX(2px);
         }
 
         .exercise-item.completed {
-          opacity: 0.55;
-          background-color: var(--bg-tertiary, #F1F5F9);
+          opacity: 0.6;
+          background: linear-gradient(135deg, var(--bg-tertiary, #F1F5F9) 0%, rgba(225, 232, 239, 0.4) 100%);
         }
 
         .exercise-item.completed .exercise-name {
@@ -417,18 +433,21 @@ export default function DashboardPage() {
           align-items: center;
           gap: 1rem;
           padding: 1rem;
-          background-color: var(--bg-base, #FAFAF8);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
-          transition: all 0.2s ease;
+          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.5) 100%);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.5rem;
+          transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .meal-item:hover {
-          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+          box-shadow: 0 4px 12px rgba(20, 184, 166, 0.08);
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
+          border-color: var(--primary-lighter, #5EEAD4);
         }
 
         .meal-item.completed {
           opacity: 0.6;
+          background: linear-gradient(135deg, var(--bg-tertiary, #F1F5F9) 0%, rgba(225, 232, 239, 0.4) 100%);
         }
 
         .meal-item.completed .meal-name {
@@ -512,18 +531,21 @@ export default function DashboardPage() {
           align-items: center;
           gap: 1rem;
           padding: 1rem;
-          background-color: var(--bg-base, #FAFAF8);
-          border: 1px solid var(--border, #E5E7EB);
-          border-radius: 0.375rem;
-          transition: all 0.2s ease;
+          background: linear-gradient(135deg, var(--bg-secondary, #F8FAFB) 0%, rgba(241, 245, 249, 0.5) 100%);
+          border: 1px solid var(--border, #E2E8F0);
+          border-radius: 0.5rem;
+          transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
         }
 
         .task-item:hover {
-          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+          box-shadow: 0 4px 12px rgba(217, 119, 6, 0.08);
+          background: linear-gradient(135deg, var(--bg-base, #FFFFFF) 0%, rgba(248, 250, 251, 0.5) 100%);
+          border-color: var(--accent-lighter, #F59E0B);
         }
 
         .task-item.completed {
           opacity: 0.6;
+          background: linear-gradient(135deg, var(--bg-tertiary, #F1F5F9) 0%, rgba(225, 232, 239, 0.4) 100%);
         }
 
         .task-item.completed .task-title {
